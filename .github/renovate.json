@@ -2,5 +2,11 @@
   "extends": [
     "github>ecomclub/renovate-config"
   ],
-  "schedule": "before 3am on the first day of the month"
+  "schedule": "before 3am on the first day of the month",
+  "packageRules": [
+    {
+      "matchPackageNames": ["firebase-admin"],
+      "allowedVersions": "<14"
+    }
+  ]
 }
