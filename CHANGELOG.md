@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.0.1](https://github.com/ecomplus/application-sdk/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#193](https://github.com/ecomplus/application-sdk/issues/193)) ([48fe084](https://github.com/ecomplus/application-sdk/commit/48fe08447858d5e0819d3ab6187ad2ad0ab00737))
+* **deps:** update dependency axios to ^1.21.1 ([#198](https://github.com/ecomplus/application-sdk/issues/198)) ([cf8c498](https://github.com/ecomplus/application-sdk/commit/cf8c4983cd0b81a576b1c38c704ea1387db3e1fa))
+* store plain Date instead of firebase-admin Timestamp on callback ([#205](https://github.com/ecomplus/application-sdk/issues/205)) ([c99a6fe](https://github.com/ecomplus/application-sdk/commit/c99a6fe4cf14f1c87669168462bcfdb9dd740bcc))
+
 ## [3.0.0](https://github.com/ecomplus/application-sdk/compare/v2.0.0...v3.0.0) (2026-03-19)
 
 
